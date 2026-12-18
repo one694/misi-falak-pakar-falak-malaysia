@@ -1,0 +1,8 @@
+{
+  "name": "Misi Falak: Pakar Falak Malaysia",
+  "description": "Aplikasi web pendidikan interaktif ilmu falak pelbagai bahasa (Bahasa Melayu, English, العربية) untuk subjek Pengurusan Falak di Malaysia, Universiti Sultan Zainal Abidin (UniSZA).",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
